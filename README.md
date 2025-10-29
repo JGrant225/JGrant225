@@ -27,31 +27,6 @@ Tools & Systems: [![Docker](https://img.shields.io/badge/Docker-2496ED?style=fla
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://www.linux.org/)
 [![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)](https://www.mathworks.com/products/matlab.html)  [![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=flat&logo=mathworks&logoColor=white)](https://www.mathworks.com/products/simulink.html)    [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)
 
----
-
-## 🔬 Research Experience
-
-**Stevens Software Engineering Research (SSE)** — *Pinnacle Undergraduate Research Assistant (May–Aug 2025)*  
-- Developed an **AI-powered software refactoring tool** in Python.  
-- Built a dataset of **300+ Java test cases** with automated validation and reporting.  
-- Integrated testing with **Maven** and **Gradle** frameworks.
-
-**SPARK Labs, Stevens Institute of Technology** — *Research Assistant (May–Sep 2024)*  
-- Studied programmer behavior when refactoring code using **ChatGPT-based analysis**.  
-- Analyzed **200+ data points** and co-authored a paper submitted to *Expert Systems with Applications (ESWA)*.
-
----
-
-## 📚 Coursework
-
-- Data Mining & Applied Machine Learning  
-- Data Structures  
-- Algorithms
-- Discrete Mathematics  
-- DevOps Principles and Practices
-
----
-
 ## 📈 Interests & Goals
 
 I’m focused on advancing my skills in:
